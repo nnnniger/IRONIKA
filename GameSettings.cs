@@ -8,6 +8,6 @@ namespace IRONIKA_0_2
 {
     public static class GameSettings
     {
-        public static int CURRENT_LEVEL = 3;
+        public static int CURRENT_LEVEL = 1;
     }
 }
